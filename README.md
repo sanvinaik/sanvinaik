@@ -16,7 +16,7 @@
 
 ### Currently
 - **Research (BrainChain MPI People):** Three-stage collaborator-retrieval pipeline (asymmetric bi-encoder retrieval, geometric complementarity scoring, selective LLM synthesis).
-- **Open Source (Apache Fineract):** 7 PRs merged across loan schedules, savings accruals, and scheduler retries; prepping for **GSoC 2027**. Also contributing to **OpenELIS Global** and **cBioPortal**.
+- **Open Source (Apache Fineract):** Several PRs merged across loan schedules, savings accruals, and scheduler retries; prepping for **GSoC 2027**. Also contributing to **OpenELIS Global** and **cBioPortal**.
 - **Systems (AI-Git):** Standalone C++ content-addressed storage & version-control engine for large AI/ML artifacts (`FastCDC`, `SHA-256`, `zlib`, `SQLite`, `MinIO`).
 
 ---
